@@ -14,7 +14,7 @@ runtime/BCL, not Roslyn — needs a different mechanism (see "Open questions").
       range is evaluated right to left and yields the elements reversed, with no extra
       call needed.
 - [ ] **`Substring` takes a start index and an end index, not a length** **[library]**.
-      Presumably inclusive, to match the range rule above.
+      The end index is inclusive (confirmed), matching the range rule above.
 - [ ] **`.Length` on a range** **[compiler/library]**, reporting how many elements the
       range covers.
 
@@ -64,4 +64,3 @@ runtime/BCL, not Roslyn — needs a different mechanism (see "Open questions").
    the casing and that `Current` is a method rather than a property.
 5. **`.Length` on `bool`-excluded types.** Confirm the intended string form for numbers
    (`12345.Length` is 5?) and for user types without `ToString` overrides.
-6. **Substring end index.** Inclusive (consistent with ranges) — confirm.
